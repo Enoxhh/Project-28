@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2> Error!!</h2>
+
+    <p>Error!!<b>try later</b></p>
+
+
+    <p id="error_message"></p>
+    <p id="demo"></p>
+    <script>
+        try {
+            document.getElementById("demo").innerHTML = x
+        }
+        catch (err) {
+            document.getElementById("error_message").innerHTML = err.message;
+        }
+    </script>
+</body>
+
+</html>
